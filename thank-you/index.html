@@ -10,7 +10,7 @@
   <style>
     :root {
       --navy: #0F2B46;
-      --navy-light: #183E63;
+      --navy-dark: #091B2D;
       --gold: #D99B16;
       --gold-hover: #C2880F;
       --cream: #FEF9EC;
@@ -46,9 +46,18 @@
       border-bottom: 4px solid var(--gold);
     }
 
+    .top-bar a {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .top-bar span {
+      color: var(--gold);
+    }
+
     .container {
       max-width: 680px;
-      margin: 48px auto;
+      margin: 44px auto;
       padding: 0 20px;
       flex: 1;
     }
@@ -64,7 +73,7 @@
     .card-header {
       background-color: var(--navy);
       color: #FFFFFF;
-      padding: 40px 32px;
+      padding: 38px 32px;
       text-align: center;
     }
 
@@ -79,7 +88,7 @@
       justify-content: center;
       font-size: 30px;
       font-weight: 700;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       box-shadow: 0 4px 14px rgba(217, 155, 22, 0.4);
     }
 
@@ -95,7 +104,7 @@
     }
 
     .card-body {
-      padding: 36px 32px;
+      padding: 34px 32px;
     }
 
     .message {
@@ -143,8 +152,8 @@
 
     .steps {
       border-top: 1px solid var(--border);
-      padding-top: 24px;
-      margin-bottom: 28px;
+      padding-top: 22px;
+      margin-bottom: 24px;
     }
 
     .steps h3 {
@@ -174,35 +183,69 @@
       font-weight: 700;
     }
 
-    .signature {
+    .contact-card {
       background-color: #F8FAFC;
       border-left: 4px solid var(--navy);
-      padding: 16px 20px;
+      padding: 18px 20px;
       border-radius: 0 8px 8px 0;
       font-size: 0.93rem;
+      margin-bottom: 24px;
     }
 
-    .signature strong {
+    .contact-card strong {
       color: var(--navy);
       display: block;
       font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .contact-card a {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    .guarantee-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
     }
 
     .links-row {
-      margin-top: 24px;
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
       justify-content: center;
     }
 
+    .btn-navy {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-navy:hover {
+      opacity: 0.92;
+    }
+
     .btn-outline {
       border: 1.5px solid var(--navy);
       color: var(--navy);
       text-decoration: none;
-      padding: 10px 18px;
+      padding: 11px 20px;
       border-radius: 8px;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       font-weight: 600;
       transition: all 0.2s ease;
     }
@@ -218,11 +261,19 @@
       font-size: 0.85rem;
       color: var(--text-muted);
     }
+
+    footer a {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
 
-  <div class="top-bar">GRACING VENTURES &bull; ASSETMENEJA</div>
+  <div class="top-bar">
+    <a href="https://gracingventures.com">GRACING VENTURES <span>&bull; ASSETMENEJA</span></a>
+  </div>
 
   <main class="container">
     <div class="card">
@@ -234,12 +285,13 @@
 
       <div class="card-body">
         <p class="message">
-          Welcome! Thank you for investing in practical, field-tested asset management tools. Whether you are reconciling Finance and Operations records or preparing for an upcoming audit, you now have the exact framework built across 2,000+ real institutional assets.
+          Thank you for investing in practical, engineer-led asset management tools. You now have the exact consolidated framework field-tested across 2,000+ real institutional assets in Tanzania.
         </p>
 
         <div class="download-box">
-          <h2>Your Resource Is Ready</h2>
-          <p>Click below to download your file immediately (a backup copy has also been sent to your email).</p>
+          <h2>Your C-A-R Toolkit Is Ready</h2>
+          <p>Click below to download your Excel workbook immediately (a copy has also been sent to your email).</p>
+          <!-- MAKE SURE THIS FILENAME MATCHES THE EXACT .XLSX FILE IN YOUR thank-you FOLDER -->
           <a href="./Consolidated_Asset_Register_Toolkit_AssetMeneja.xlsx" class="btn-primary" download>
             Download C-A-R Toolkit (.xlsx)
           </a>
@@ -248,24 +300,29 @@
         <div class="steps">
           <h3>Quick-Start Next Steps (Takes 15 Minutes)</h3>
           <ul>
-            <li><strong>Step 1:</strong> Open <strong>Tab 1 (Start Here Guide)</strong> to review the 5-step rollout roadmap and TRA depreciation classes.</li>
-            <li><strong>Step 2:</strong> Run the <strong>15-Point Data Gap Checklist (Tab 4)</strong> to score your current register's audit readiness.</li>
-            <li><strong>Step 3:</strong> Need support training your team or auditing your facility? Reach out directly below.</li>
+            <li><strong>Step 1:</strong> Open <strong>Tab 1 (Executive Start-Here Guide)</strong> for the 5-step rollout roadmap and TRA depreciation classes.</li>
+            <li><strong>Step 2:</strong> Complete the <strong>15-Point Data Gap Audit (Tab 4)</strong> to score your current register's readiness.</li>
+            <li><strong>Step 3:</strong> Need support training your team, auditing your facility, or deploying AssetMeneja? Reach out below.</li>
           </ul>
         </div>
 
-        <div class="signature">
-          <strong>Grace Sambali, PEng(T)</strong>
-          Registered Electrical Engineer &amp; Founder, Gracing Ventures / AssetMeneja<br />
-          7-Day Money-Back Guarantee: If this resource does not meet your expectations, reply to your receipt within 7 days for a full refund.
+        <div class="contact-card">
+          <strong>Grace Sambali, PEng(T) — Founder &amp; Project Lead</strong>
+          Gracing Ventures &bull; Dar es Salaam, Tanzania<br />
+          WhatsApp / Phone: <a href="https://wa.me">+255 748 808 697</a><br />
+          Email: <a href="mailto:operations@gracingventures.com">operations@gracingventures.com</a><br />
+          Website: <a href="https://gracingventures.com">gracingventures.com</a>
+          <div class="guarantee-note">
+            <strong>7-Day Money-Back Guarantee:</strong> If this toolkit does not meet your expectations, message us via WhatsApp or email within 7 days for a full 100% refund.
+          </div>
         </div>
 
         <div class="links-row">
-          <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn-outline">
-            Subscribe to The Asset Detective on LinkedIn
+          <a href="https://gracingventures.com" class="btn-navy">
+            &larr; Return to GracingVentures.com
           </a>
           <a href="https://wa.me" target="_blank" rel="noopener" class="btn-outline">
-            Chat on WhatsApp
+            Enquire via WhatsApp
           </a>
         </div>
       </div>
@@ -273,7 +330,7 @@
   </main>
 
   <footer>
-    &copy; 2026 Gracing Ventures. All rights reserved.
+    &copy; 2026 <a href="https://gracingventures.com">Gracing Ventures</a> &bull; Facility Asset Management &bull; Dar es Salaam, Tanzania
   </footer>
 
 </body>
