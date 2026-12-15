@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | Gracing Ventures</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0F2B46;
+      --navy-light: #183E63;
+      --gold: #D99B16;
+      --gold-hover: #C2880F;
+      --cream: #FEF9EC;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F8FAFC;
+      color: var(--text-main);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .top-bar {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      padding: 16px 24px;
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 0 20px;
+      flex: 1;
+    }
+
+    .card {
+      background: #FFFFFF;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(15, 43, 70, 0.08);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .card-header {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      padding: 40px 32px;
+      text-align: center;
+    }
+
+    .check-badge {
+      width: 64px;
+      height: 64px;
+      background-color: var(--gold);
+      color: var(--navy);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(217, 155, 22, 0.4);
+    }
+
+    .card-header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .card-header p {
+      color: #CBD5E1;
+      font-size: 1rem;
+    }
+
+    .card-body {
+      padding: 36px 32px;
+    }
+
+    .message {
+      font-size: 1rem;
+      color: var(--text-main);
+      margin-bottom: 24px;
+    }
+
+    .download-box {
+      background-color: var(--cream);
+      border: 1.5px solid var(--gold);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .download-box h2 {
+      color: var(--navy);
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .download-box p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 0.98rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gold-hover);
+    }
+
+    .steps {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      margin-bottom: 28px;
+    }
+
+    .steps h3 {
+      color: var(--navy);
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+
+    .steps ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .steps li {
+      position: relative;
+      padding-left: 26px;
+      margin-bottom: 10px;
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .steps li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .signature {
+      background-color: #F8FAFC;
+      border-left: 4px solid var(--navy);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.93rem;
+    }
+
+    .signature strong {
+      color: var(--navy);
+      display: block;
+      font-size: 1rem;
+    }
+
+    .links-row {
+      margin-top: 24px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--navy);
+      color: var(--navy);
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">GRACING VENTURES &bull; ASSETMENEJA</div>
+
+  <main class="container">
+    <div class="card">
+      <div class="card-header">
+        <div class="check-badge">&#10003;</div>
+        <h1>Thank You for Your Purchase!</h1>
+        <p>Your order with Gracing Ventures has been confirmed.</p>
+      </div>
+
+      <div class="card-body">
+        <p class="message">
+          Welcome! Thank you for investing in practical, field-tested asset management tools. Whether you are reconciling Finance and Operations records or preparing for an upcoming audit, you now have the exact framework built across 2,000+ real institutional assets.
+        </p>
+
+        <div class="download-box">
+          <h2>Your Resource Is Ready</h2>
+          <p>Click below to download your file immediately (a backup copy has also been sent to your email).</p>
+          <a href="./Consolidated_Asset_Register_Toolkit_AssetMeneja.xlsx" class="btn-primary" download>
+            Download C-A-R Toolkit (.xlsx)
+          </a>
+        </div>
+
+        <div class="steps">
+          <h3>Quick-Start Next Steps (Takes 15 Minutes)</h3>
+          <ul>
+            <li><strong>Step 1:</strong> Open <strong>Tab 1 (Start Here Guide)</strong> to review the 5-step rollout roadmap and TRA depreciation classes.</li>
+            <li><strong>Step 2:</strong> Run the <strong>15-Point Data Gap Checklist (Tab 4)</strong> to score your current register's audit readiness.</li>
+            <li><strong>Step 3:</strong> Need support training your team or auditing your facility? Reach out directly below.</li>
+          </ul>
+        </div>
+
+        <div class="signature">
+          <strong>Grace Sambali, PEng(T)</strong>
+          Registered Electrical Engineer &amp; Founder, Gracing Ventures / AssetMeneja<br />
+          7-Day Money-Back Guarantee: If this resource does not meet your expectations, reply to your receipt within 7 days for a full refund.
+        </div>
+
+        <div class="links-row">
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn-outline">
+            Subscribe to The Asset Detective on LinkedIn
+          </a>
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn-outline">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Gracing Ventures. All rights reserved.
+  </footer>
+
+</body>
+</html>
